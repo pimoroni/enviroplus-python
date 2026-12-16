@@ -46,6 +46,9 @@ sudo apt install python3-numpy python3-smbus python3-pil python3-setuptools
 * Enable i2c: `raspi-config nonint do_i2c 0`
 * Enable SPI: `raspi-config nonint do_spi 0`
 
+To use the microphone, add `dtoverlay=adau7002-simple` to `/boot/firmware/config.txt`
+on Bookworm or `/boot/config.txt` on Bullseye, then reboot.
+
 And if you're using a PMS5003 sensor you will need to:
 
 ### Bookworm
