@@ -7,3 +7,5 @@ hatch
 hatch-fancy-pypi-readme
 tox
 pdoc
+# Hatch 1.15 on Python 3.9 uses virtualenv's pre-21 discovery API.
+virtualenv<21; python_version == "3.9"
