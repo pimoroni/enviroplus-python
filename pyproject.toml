@@ -87,6 +87,10 @@ exclude = [
 ]
 line-length = 200
 
+[tool.ruff.lint]
+# Keep the pre-0.16 defaults used when the project adopted Ruff.
+select = ["E4", "E7", "E9", "F"]
+
 [tool.codespell]
 skip = """
 ./.tox,\
