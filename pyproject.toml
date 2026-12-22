@@ -127,7 +127,8 @@ apt_packages = [
 ]
 configtxt = [
     "dtoverlay=pi3-miniuart-bt",
-    "dtoverlay=adau7002-simple"
+    "dtoverlay=adau7002-simple",
+    "dtoverlay=spi0-2cs,no_miso"
 ]
 commands = [
 	"printf \"Setting up i2c and SPI..\\n\"",
